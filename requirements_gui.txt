@@ -1,0 +1,6 @@
+# 界面依赖：优先 ONNX 推理（无需 PyTorch）
+onnxruntime>=1.16.0
+opencv-python>=4.8.0
+PyQt5>=5.15.0
+Pillow>=10.0.0
+numpy>=1.24.0

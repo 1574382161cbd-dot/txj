@@ -1,0 +1,39 @@
+{
+  "source_csv": "E:\\下载\\123\\项目\\论文\\TXJ\\MIO-TCD_trucks\\gt_train_trucks_only.csv",
+  "out_dir": "E:\\下载\\123\\项目\\论文\\TXJ\\data\\splits",
+  "split_seed": 42,
+  "ratios": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "counts": {
+    "all": 66372,
+    "train": 46460,
+    "val": 9956,
+    "test": 9956
+  },
+  "stratify_column": "label",
+  "per_class": {
+    "train": {
+      "articulated_truck": 7242,
+      "pickup_truck": 35634,
+      "single_unit_truck": 3584
+    },
+    "val": {
+      "articulated_truck": 1552,
+      "pickup_truck": 7636,
+      "single_unit_truck": 768
+    },
+    "test": {
+      "articulated_truck": 1552,
+      "pickup_truck": 7636,
+      "single_unit_truck": 768
+    },
+    "all": {
+      "articulated_truck": 10346,
+      "pickup_truck": 50906,
+      "single_unit_truck": 5120
+    }
+  }
+}

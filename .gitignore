@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.venv_gui/
+venv/
+checkpoints/*.pt
+!checkpoints/best.pt
+checkpoints/*.onnx.data
+!checkpoints/best.onnx
+!checkpoints/best.onnx.data
+!checkpoints/best.onnx.meta.json
+data/recognition.db
+gui_crash.log
+data/image_dataset/
+.idea/
+.vscode/

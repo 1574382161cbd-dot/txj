@@ -1,0 +1,9 @@
+{
+  "class_names": [
+    "articulated_truck",
+    "pickup_truck",
+    "single_unit_truck"
+  ],
+  "img_size": 224,
+  "use_cbam": false
+}
